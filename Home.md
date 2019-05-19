@@ -1,9 +1,13 @@
-Important Conference
+[Important Conference](http://www.conferencelist.info/)
 ---
 - ICLR
 - SIGIR
 - WEBCONF
-
+- CVPR
+- NIPS
+- CIKM
+- EMNLP
+- IJCNLP
 
 Authors
 ---
