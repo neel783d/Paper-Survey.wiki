@@ -8,6 +8,7 @@
 - CIKM
 - EMNLP
 - IJCNLP
+- CoNLL
 
 Authors
 ---
